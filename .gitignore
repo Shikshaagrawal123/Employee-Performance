@@ -1,0 +1,44 @@
+# =============================================
+# .gitignore - Files to exclude from Git
+# =============================================
+
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files (NEVER commit these)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env
+backend/.env
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+
+# Upload folders
+uploads/
+backend/uploads/
+
+# Log files
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.tmp
+*.temp

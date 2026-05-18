@@ -27,18 +27,9 @@ const app = express();
 // =============================================
 
 // CORS Configuration - Allow frontend to communicate with backend
-app.use(
-  cors({
-    origin: [
-      "http://localhost:5173", // Vite default dev port
-      "http://localhost:3000",
-      process.env.FRONTEND_URL || "*",
-    ],
-    credentials: true,
-    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-  })
-);
+app.use(cors({
+  origin: "*"
+}));
 
 // Parse incoming JSON requests
 app.use(express.json({ limit: "10mb" }));

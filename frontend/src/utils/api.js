@@ -7,7 +7,7 @@ import axios from "axios";
 
 // Create axios instance with base URL from env
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
+  baseURL:  "https://employee-performance-backend-orcp.onrender.com/api",
   headers: {
     "Content-Type": "application/json",
   },
